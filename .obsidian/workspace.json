@@ -12,10 +12,14 @@
             "id": "354b4c3fa3c2cad7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "AGENTS"
             }
           }
         ]
@@ -108,6 +112,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "AGENTS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,7 +122,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for AGENTS"
             }
           },
           {
@@ -126,11 +131,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "AGENTS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from AGENTS"
             }
           },
           {
@@ -168,12 +174,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "AGENTS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of AGENTS"
             }
           }
         ]
@@ -196,6 +203,12 @@
   },
   "active": "354b4c3fa3c2cad7",
   "lastOpenFiles": [
+    "30-39 People & Network/30 Contacts/30.01 João Silva.md",
+    "30-39 People & Network/32 Events/32.03 Sharing Moments Jan 2026.md",
+    "30-39 People & Network/30 Contacts/30.05 Rui Cavaco.md",
+    "30-39 People & Network/30 Contacts/30.04 Maria Sousa.md",
+    "30-39 People & Network/30 Contacts/30.01 Jo├úo Silva.md",
+    "30-39 People & Network/32 Events/32.03 Tech Conference.md",
     "Welcome.md",
     "30-39 People & Network/33 Follow-ups/33.01 Follow-up Queue.md",
     "30-39 People & Network/33 Follow-ups",
@@ -203,7 +216,6 @@
     "30-39 People & Network/34 Network Map",
     "30-39 People & Network/30 Contacts/30.03 Rui Mendes.md",
     "30-39 People & Network/30 Contacts/30.02 Ana Costa.md",
-    "30-39 People & Network/30 Contacts/30.01 Jo├úo Silva.md",
     "30-39 People & Network/30 Contacts",
     "30-39 People & Network/32 Events/32.02 Startup Weekend Loul├⌐ 2025.md",
     "30-39 People & Network/32 Events/32.01 Flutter Meetup Lisboa Jan 2026.md",
