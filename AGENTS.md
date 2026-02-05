@@ -1,8 +1,10 @@
 # Obsidian Personal CRM
 
-A personal CRM managed as an Obsidian vault, organized with the Johnny Decimal system.
+> **Idioma:** Este vault está inteiramente em Português de Portugal (pt-PT). Todo o conteúdo gerado deve utilizar Português Europeu.
 
-## Vault Structure (Johnny Decimal)
+Um CRM pessoal gerido como vault Obsidian, organizado com o sistema Johnny Decimal.
+
+## Estrutura do Vault (Johnny Decimal)
 
 ```
 30-39 People & Network
@@ -13,15 +15,15 @@ A personal CRM managed as an Obsidian vault, organized with the Johnny Decimal s
 └── 34 Network Map/    → 34.01 Index.md
 ```
 
-## ID Assignment
+## Atribuição de IDs
 
-- IDs are sequential within each category (30.01, 30.02, 30.03...)
-- To find the next available ID, scan existing files in the category folder
-- Never reuse an ID, even if the original note was deleted
+- Os IDs são sequenciais dentro de cada categoria (30.01, 30.02, 30.03...)
+- Para encontrar o próximo ID disponível, consultar os ficheiros existentes na pasta da categoria
+- Nunca reutilizar um ID, mesmo que a nota original tenha sido eliminada
 
-## Note Templates
+## Modelos de Notas
 
-### Contact (30.xx)
+### Contacto (30.xx)
 
 ```markdown
 ---
@@ -56,7 +58,7 @@ warmth: cold | warm | hot
 ## Follow-up
 ```
 
-### Company (31.xx)
+### Empresa (31.xx)
 
 ```markdown
 ---
@@ -75,7 +77,7 @@ tags: [company]
 ## Notes
 ```
 
-### Event (32.xx)
+### Evento (32.xx)
 
 ```markdown
 ---
@@ -97,26 +99,26 @@ tags: [event]
 ## Follow-ups Created
 ```
 
-## Conventions
+## Convenções
 
-- Wikilinks for all cross-references: `[[30.XX Name]]`
-- Frontmatter always includes: jd-id, type, tags
-- Warmth scale: `cold` (no recent contact) → `warm` (occasional) → `hot` (active relationship)
-- Interaction types: coffee, call, video, email, event, slack, linkedin
-- All generated content MUST be in Portuguese (pt-PT)
-- Dates in ISO format: YYYY-MM-DD
+- Wikilinks para todas as referências cruzadas: `[[30.XX Nome]]`
+- Frontmatter inclui sempre: jd-id, type, tags
+- Escala warmth: `cold` (sem contacto recente) → `warm` (ocasional) → `hot` (relação activa)
+- Tipos de interação: coffee, call, video, email, event, slack, linkedin
+- Todo o conteúdo gerado DEVE estar em Português de Portugal (pt-PT)
+- Datas em formato ISO: YYYY-MM-DD
 
-## Cross-linking Rules
+## Regras de Cross-linking
 
-- Contact ↔ Company: bidirectional link
-- Contact ↔ Event: bidirectional link (contact's `met-at`, event's `people-met`)
-- Contact ↔ Contact: link in Notes section when introduced by someone
+- Contacto ↔ Empresa: link bidirecional
+- Contacto ↔ Evento: link bidirecional (`met-at` do contacto, `people-met` do evento)
+- Contacto ↔ Contacto: link na secção Notes quando apresentados por alguém
 
-## Related Skills
+## Skills Relacionadas
 
-See `.github/skills/` for specific tasks:
+Ver `.github/skills/` para tarefas específicas:
 
-- `crm-log-interaction` — record a meeting, call, coffee, or conversation
-- `crm-new-contact` — create a new contact note with all links
-- `crm-follow-ups` — check who needs follow-up this week
-- `crm-meeting-prep` — prepare context before meeting someone
+- `crm-log-interaction` — registar uma reunião, chamada, café ou conversa
+- `crm-new-contact` — criar uma nova nota de contacto com todos os links
+- `crm-follow-ups` — verificar quem precisa de follow-up esta semana
+- `crm-meeting-prep` — preparar contexto antes de encontrar alguém
