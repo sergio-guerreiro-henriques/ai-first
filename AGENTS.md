@@ -114,11 +114,3 @@ tags: [event]
 - Contacto ↔ Evento: link bidirecional (`met-at` do contacto, `people-met` do evento)
 - Contacto ↔ Contacto: link na secção Notes quando apresentados por alguém
 
-## Skills Relacionadas
-
-Ver `.github/skills/` para tarefas específicas:
-
-- `crm-log-interaction` — registar uma reunião, chamada, café ou conversa
-- `crm-new-contact` — criar uma nova nota de contacto com todos os links
-- `crm-follow-ups` — verificar quem precisa de follow-up esta semana
-- `crm-meeting-prep` — preparar contexto antes de encontrar alguém
