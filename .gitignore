@@ -1,0 +1,6 @@
+# Obsidian - user-specific config
+.obsidian/workspace.json
+.obsidian/graph.json
+
+# Claude Code
+.claude/
